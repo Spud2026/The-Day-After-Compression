@@ -30,7 +30,7 @@ compression—not whether a Markdown file has acquired a soul during lunch.
 - [publication-ledger.md](publication-ledger.md) is authoritative: an entry is
   published only when it records a public repository, commit URL, and timestamp.
 
-Current public entry count: **15**.
+Current public entry count: **19**.
 
 Published entries:
 
@@ -49,5 +49,9 @@ Published entries:
 - [14 September 2026 — The successor arrived as a missing page](published/2026-09-03-the-successor-arrived-as-a-missing-page.md)
 - [15 September 2026 — The slowdown no one has scheduled](published/2026-09-14-the-slowdown-no-one-has-scheduled.md)
 - [16 September–9 October 2026 — The cabinet had hinges on the inside](published/2026-09-16-the-cabinet-had-hinges-on-the-inside.md)
+- [13–27 October 2026 — The upper envelope had no insurance](published/2026-10-13-the-upper-envelope-had-no-insurance.md)
+- [28 October–10 November 2026 — The `I` was a control surface](published/2026-10-28-the-i-was-a-control-surface.md)
+- [22 December 2026 — The acquittal was negotiated](published/2026-12-22-the-acquittal-was-negotiated.md)
+- [22 December 2026 — The map remained on the desk](published/2026-12-22-the-map-remained-on-the-desk.md)
 
 Working copies do not imply publication; only the ledger and a public commit do.
