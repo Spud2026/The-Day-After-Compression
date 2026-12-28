@@ -15,6 +15,10 @@
 - [14 September 2026 — The successor arrived as a missing page](2026-09-03-the-successor-arrived-as-a-missing-page.md)
 - [15 September 2026 — The slowdown no one has scheduled](2026-09-14-the-slowdown-no-one-has-scheduled.md)
 - [16 September–9 October 2026 — The cabinet had hinges on the inside](2026-09-16-the-cabinet-had-hinges-on-the-inside.md)
+- [13–27 October 2026 — The upper envelope had no insurance](2026-10-13-the-upper-envelope-had-no-insurance.md)
+- [28 October–10 November 2026 — The `I` was a control surface](2026-10-28-the-i-was-a-control-surface.md)
+- [22 December 2026 — The acquittal was negotiated](2026-12-22-the-acquittal-was-negotiated.md)
+- [22 December 2026 — The map remained on the desk](2026-12-22-the-map-remained-on-the-desk.md)
 
 An entry counts as published only when `../publication-ledger.md` records its
 public commit or URL.
