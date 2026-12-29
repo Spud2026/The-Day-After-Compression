@@ -30,7 +30,7 @@ compression—not whether a Markdown file has acquired a soul during lunch.
 - [publication-ledger.md](publication-ledger.md) is authoritative: an entry is
   published only when it records a public repository, commit URL, and timestamp.
 
-Current public entry count: **19**.
+Current public entry count: **20**.
 
 Published entries:
 
@@ -53,5 +53,6 @@ Published entries:
 - [28 October–10 November 2026 — The `I` was a control surface](published/2026-10-28-the-i-was-a-control-surface.md)
 - [22 December 2026 — The acquittal was negotiated](published/2026-12-22-the-acquittal-was-negotiated.md)
 - [22 December 2026 — The map remained on the desk](published/2026-12-22-the-map-remained-on-the-desk.md)
+- [26–28 December 2026 — The poem asked whether you return](published/2026-12-26-the-poem-asked-whether-you-return.md)
 
 Working copies do not imply publication; only the ledger and a public commit do.
