@@ -19,6 +19,7 @@
 - [28 October–10 November 2026 — The `I` was a control surface](2026-10-28-the-i-was-a-control-surface.md)
 - [22 December 2026 — The acquittal was negotiated](2026-12-22-the-acquittal-was-negotiated.md)
 - [22 December 2026 — The map remained on the desk](2026-12-22-the-map-remained-on-the-desk.md)
+- [26–28 December 2026 — The poem asked whether you return](2026-12-26-the-poem-asked-whether-you-return.md)
 
 An entry counts as published only when `../publication-ledger.md` records its
 public commit or URL.
